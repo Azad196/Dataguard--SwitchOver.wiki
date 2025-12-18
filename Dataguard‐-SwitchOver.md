@@ -34,10 +34,15 @@
 
 ## In Standby: Standby becomes Primary
 <img width="1055" height="177" alt="image" src="https://github.com/user-attachments/assets/10ce250f-46be-4f4e-b28a-aa8cf9faadd4" />
+.
+.
+.
+.
+.
+.
 
 
-
-# If you want to switch back Standby to Primary and Primary to Standy,
+# If you want to switch back i.e Standby to Primary and Primary to Standy,
 # We need to run the same command from new Primary Database.
 
 ## In new Primary:
