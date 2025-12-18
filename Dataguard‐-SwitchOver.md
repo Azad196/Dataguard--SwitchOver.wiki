@@ -50,5 +50,5 @@
 ## From new Primary: Primary becomes Standby (Original state)
 <img width="1080" height="235" alt="image" src="https://github.com/user-attachments/assets/a6c3e62f-c453-4d64-8e3d-2b81403f0457" />
 
-## From new Standby: Standby becomes Primary (Originaa state)
+## From new Standby: Standby becomes Primary (Original state)
 <img width="1057" height="235" alt="image" src="https://github.com/user-attachments/assets/55f72d09-8479-4905-bcea-e3b86b64350c" />
