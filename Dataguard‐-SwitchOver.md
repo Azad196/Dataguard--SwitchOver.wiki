@@ -29,9 +29,9 @@
 
 # To verify:
 
-## In Primary:
+## In Primary: Primary becomes Standby
 <img width="1046" height="232" alt="image" src="https://github.com/user-attachments/assets/0fd95c88-3ffa-4376-a664-299b6561120d" />
 
-## In Standby:
+## In Standby: Standby becomes Primary
 <img width="1055" height="177" alt="image" src="https://github.com/user-attachments/assets/10ce250f-46be-4f4e-b28a-aa8cf9faadd4" />
 
