@@ -35,10 +35,15 @@
 ## In Standby: Standby becomes Primary
 <img width="1055" height="177" alt="image" src="https://github.com/user-attachments/assets/10ce250f-46be-4f4e-b28a-aa8cf9faadd4" />
 .
+
 .
+
 .
+
 .
+
 .
+
 .
 
 
